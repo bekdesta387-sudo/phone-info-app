@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhoneInfo</string>
+    <string name="accessibility_description">ይህ አገልግሎት የስልክ መረጃዎን ለመሰብሰብ ይረዳል</string>
+    <string name="btn_send">መረጃ ላክ</string>
+    <string name="status_idle">ዝግጁ</string>
+    <string name="status_working">በሂደት ላይ...</string>
+</resources>
